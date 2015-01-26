@@ -5,4 +5,8 @@ Autographical videos of prominent neuroscientists: [http://www.sfn.org/about/his
 
 Rafal's table of abbreviations for brain areas: [https://www.cs.bris.ac.uk/Teaching/Resources/COMS30127/Abbreviations.pdf](https://www.cs.bris.ac.uk/Teaching/Resources/COMS30127/Abbreviations.pdf)
 
-Gray's anatomy: [http://archive.org/stream/anatomyofhumanbo1918gray#page/720/mode/2up](http://archive.org/stream/anatomyofhumanbo1918gray#page/720/mode/2up)
+1918 Gray's anatomy: [http://archive.org/stream/anatomyofhumanbo1918gray#page/720/mode/2up](http://archive.org/stream/anatomyofhumanbo1918gray#page/720/mode/2up)
+
+The Clive Wearing video: [https://www.youtube.com/watch?v=Vwigmktix2Y](https://www.youtube.com/watch?v=Vwigmktix2Y)
+
+The Hubel and Weisel video: [https://www.youtube.com/watch?v=KE952yueVLA](https://www.youtube.com/watch?v=KE952yueVLA)
