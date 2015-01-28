@@ -12,3 +12,7 @@ The Clive Wearing video: [https://www.youtube.com/watch?v=Vwigmktix2Y](https://w
 The character Hodor in the Game of Thrones, a popular fantasy series, may be based on Tan, Broca's patient with expressive aphasia: [https://www.youtube.com/watch?v=h5X6Qn9hQHk](https://www.youtube.com/watch?v=h5X6Qn9hQHk)
 
 The Hubel and Weisel video: [https://www.youtube.com/watch?v=KE952yueVLA](https://www.youtube.com/watch?v=KE952yueVLA)
+
+Scientific American blog about Broca and Tan: [http://blogs.scientificamerican.com/literally-psyched/2013/02/08/the-man-who-couldnt-speakand-how-he-revolutionized-psychology/](http://blogs.scientificamerican.com/literally-psyched/2013/02/08/the-man-who-couldnt-speakand-how-he-revolutionized-psychology/)
+
+
