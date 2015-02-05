@@ -17,4 +17,5 @@ The Hubel and Weisel video: [https://www.youtube.com/watch?v=KE952yueVLA](https:
 
 Scientific American blog about Broca and Tan: [http://blogs.scientificamerican.com/literally-psyched/2013/02/08/the-man-who-couldnt-speakand-how-he-revolutionized-psychology/](http://blogs.scientificamerican.com/literally-psyched/2013/02/08/the-man-who-couldnt-speakand-how-he-revolutionized-psychology/)
 
+Animation of the K/Na pump: [https://www.youtube.com/watch?v=P-imDC1txWw](https://www.youtube.com/watch?v=P-imDC1txWw)
 
