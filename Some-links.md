@@ -10,6 +10,7 @@ Rafal's table of abbreviations for brain areas: [https://www.cs.bris.ac.uk/Teach
 The Clive Wearing video: [https://www.youtube.com/watch?v=Vwigmktix2Y](https://www.youtube.com/watch?v=Vwigmktix2Y)
 
 An amusing but challenging python challenge site: [http://www.pythonchallenge.com/](http://www.pythonchallenge.com/)
+
 The character Hodor in the Game of Thrones, a popular fantasy series, may be based on Tan, Broca's patient with expressive aphasia: [https://www.youtube.com/watch?v=h5X6Qn9hQHk](https://www.youtube.com/watch?v=h5X6Qn9hQHk)
 
 The Hubel and Weisel video: [https://www.youtube.com/watch?v=KE952yueVLA](https://www.youtube.com/watch?v=KE952yueVLA)
