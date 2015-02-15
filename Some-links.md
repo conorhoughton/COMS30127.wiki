@@ -21,4 +21,4 @@ Animation of the K/Na pump: [https://www.youtube.com/watch?v=P-imDC1txWw](https:
 
 Article about the lives of McCullogh and Pitts [http://nautil.us/issue/21/information/the-man-who-tried-to-redeem-the-world-with-logic](http://nautil.us/issue/21/information/the-man-who-tried-to-redeem-the-world-with-logic)
 
-Ion channels, the action potential and synapses described in dance form, by some medical students: (https://www.youtube.com/watch?v=TQ7NIvXEpVY)[https://www.youtube.com/watch?v=TQ7NIvXEpVY]
+Ion channels, the action potential and synapses described in dance form, by some medical students: [https://www.youtube.com/watch?v=TQ7NIvXEpVY](https://www.youtube.com/watch?v=TQ7NIvXEpVY)
